@@ -11,4 +11,21 @@ content:
            - http://www.opengis.net/spec/ogcapi-common-1/1.0/conf/json
            - http://www.opengis.net/spec/ogcapi-common-1/1.0/conf/html
            - http://www.opengis.net/spec/ogcapi-common-1/1.0/conf/oas30
-           - http://www.opengis.net/spec/ogcapi-common-2/1.0/conf/collections
+           - https://www.opengis.net/spec/ogcapi-common-2/1.0/conf/collections
+           - https://www.opengis.net/spec/ogcapi-common-4/1.0/conf/searchable-collections
+           - https://www.opengis.net/spec/ogcapi-common-4/1.0/conf/sortable-collections
+           - https://www.opengis.net/spec/ogcapi-common-4/1.0/conf/filterable-collections
+           - https://www.opengis.net/spec/ogcapi-common-4/1.0/conf/hierarchical-collections
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/record-core
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/record-collection
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/crawlable-catalog
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/local-resources-catalog
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/autodiscovery
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/record-core-query-parameters
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/local-resources-catalog-query-parameters
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/sorting
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/local-resources-catalog-sorting
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/filtering
+           - http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/local-resources-catalog-filtering
+           - http://www.opengis.net/spec/cql2/1.0/conf/basic-cql2
+           - http://www.opengis.net/spec/cql2/1.0/conf/cql2-text

@@ -11,5 +11,5 @@ part:: The `/collections` resource SHALL support a query parameter `sortby` for 
 The corresponding regular expression pattern for one of the comma-separated term is `+++^[+-]?[^+\-\s,][^\s,]*$+++`.
 part:: The default sort order for a given sortable when not explicitly specified SHALL be ascending (i.e., `{plus}`).
 part:: The `/collections` resource SHALL include in its `links` property a link to a schema of the sortables (as defined in OGC API - Common - Part 3: Schemas) that can be used for sorting the list of collections
-using the link relation type https://www.opengis.net/def/rel/ogc/1.0/sortables.
+using the link relation type http://www.opengis.net/def/rel/ogc/1.0/sortables.
 ====

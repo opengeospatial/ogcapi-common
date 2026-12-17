@@ -22,11 +22,11 @@ content:
           type: text/html
           title: the API documentation
         - href: http://data.example.org/conformance
-          rel: http://www.opengis.net/def/rel/ogc/1.0/conformance
+          rel: https://www.opengis.net/def/rel/ogc/1.0/conformance
           type: application/json
           title: OGC API conformance classes implemented by this service
         - href: http://data.example.org/collections
-          rel: http://www.opengis.net/def/rel/ogc/1.0/data
+          rel: https://www.opengis.net/def/rel/ogc/1.0/data
           type: application/json
           title: Information about the collections
   text/html:

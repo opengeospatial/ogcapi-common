@@ -26,9 +26,9 @@ In this case, in addition to the five OGC API - Records conformance classes ment
 
 [cols="2,7",options="header"]
 |===
-| OGC API - Records Requirements Class | URI
-| https://docs.ogc.org/is/20-004r1/20-004r1.html#clause-filtering[Filtering]                                                       | https://www.opengis.net/spec/ogcapi-records-1/1.0/conf/filtering
-| https://docs.ogc.org/is/20-004r1/20-004r1.html#clause-local-resources-catalog_filtering[Local Resources Catalog - Filtering]     | https://www.opengis.net/spec/ogcapi-records-1/1.0/conf/local-resources-catalog-filtering
+| OGC API - Records Requirements Class | Conformance Class URI
+| https://docs.ogc.org/is/20-004r1/20-004r1.html#clause-filtering[Filtering]                                                       | http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/filtering
+| https://docs.ogc.org/is/20-004r1/20-004r1.html#clause-local-resources-catalog_filtering[Local Resources Catalog - Filtering]     | http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/local-resources-catalog-filtering
 |===
 
 [[filtering-filter-parameter]]
@@ -45,7 +45,7 @@ If an Implementation supports a `keywords` array queryable as well as the CQL2 A
 include::./recommendations/filterable-collections/REC_filtering-queryables.adoc[]
 
 The Implementation also needs to return a queryables schema from some end-point (e.g., `/collectionsQueryables`) linked to using the
-https://www.opengis.net/def/rel/ogc/1.0/queryables link relation from the `/collections` end-point. The client can discover the available queryables from the `properties` of that schema.
+http://www.opengis.net/def/rel/ogc/1.0/queryables link relation from the `/collections` end-point. The client can discover the available queryables from the `properties` of that schema.
 
 While this implies a first request to discover the queryables end-point,
 the client could use `/collections?filter=false` (or `/collections?limit=1` if the Searchable Collections requirement class is also implemented) to limit the size of that initial response.
