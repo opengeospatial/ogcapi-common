@@ -2,11 +2,11 @@
 name: sortby
 in: query
 description: |-
-  Specifies a comma-separated list of property names by which the response shall
-  be sorted.  If the property name is preceded by a plus (+) sign it indicates
-  an ascending sort for that property.  If the property name is preceded by a
-  minus (-) sign it indicates a descending sort for that property.  If the
-  property is not preceded by a plus or minus, then the default sort order
+  Specifies a comma-separated list of sortables by which the response shall
+  be sorted.  If the sortable is preceded by a plus (+) sign it indicates
+  an ascending sort for that sortable.  If the sortable is preceded by a
+  minus (-) sign it indicates a descending sort for that sortable.  If the
+  sortable is not preceded by a plus or minus, then the default sort order
   implied is ascending (+).
 required: false
 schema:
@@ -14,7 +14,7 @@ schema:
   minItems: 1
   items:
     type: string
-    pattern: '^[+-]?[^+\-\s].*$'
-    example: title
+    pattern: '^[+-]?[^+\-\s,][^\s,]*$'
+    example: '+title'
 explode: false
 style: form

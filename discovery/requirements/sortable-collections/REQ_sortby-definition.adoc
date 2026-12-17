@@ -1,14 +1,15 @@
-:sortby_regex: ^[+-]?[^+\-\s].*$
+[[req_sortable-collections_sortby-param]]
 
-[[req_searchable-collections_sortby-param]]
+:sortby-regex: ^[+-]?[^+\-\s,][^\s,]*$
 
 [requirement]
 ====
 [%metadata]
 identifier:: /req/sortable-collections/sortby-param
-part:: The `/collections` resource SHALL support a query parameter `sortby` for the GET operation whose value can be a comma-separated list of sortables expressed as text using the pattern `'{sortby_regex}'`.
-part:: The default sort order for a given sortable when not explicitly specified SHALL be ascending (i.e., `+`).
-part:: The Implementation SHALL support at minimum `id` and `title` as sortables.
+part:: The `/collections` resource SHALL support a query parameter `sortby` for the GET operation whose value can be a comma-separated list of sortables
+(which are not allowed to start by a `{plus}` or `-`, or contain a comma or whitespace), optionally prefixed by a plus (`{plus}`) or minus (`-`) sign indicating a sorting order.
+The corresponding regular expression pattern for one of the comma-separated term is `+++^[+-]?[^+\-\s,][^\s,]*$+++`.
+part:: The default sort order for a given sortable when not explicitly specified SHALL be ascending (i.e., `{plus}`).
 part:: The `/collections` resource SHALL include in its `links` property a link to a schema of the sortables (as defined in OGC API - Common - Part 3: Schemas) that can be used for sorting the list of collections
 using the link relation type https://www.opengis.net/def/rel/ogc/1.0/sortables.
 ====
