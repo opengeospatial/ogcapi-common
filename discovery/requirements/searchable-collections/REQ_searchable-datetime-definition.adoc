@@ -15,6 +15,6 @@ interval-half-bounded-end   = date-time "/" [".."]
 interval                    = interval-bounded / interval-half-bounded-start / interval-half-bounded-end
 datetime                    = date-time / interval
 ----
-part:: Server implementations SHALL interpret the `date-time` as specified by link:https://tools.ietf.org/html/rfc3339#section-5.6[RFC 3339, 5.6] supporting at least UTC time with the notation ending with a Z (with support for local time offsets optional).
+part:: Server implementations SHALL interpret the `date-time` as specified by link:https://tools.ietf.org/html/rfc3339#section-5.6[RFC 3339, 5.6] supporting both UTC time with the notation ending with a Z, as well as local time offsets.
 part:: When a double-dot (`..`) or an empty string is specified in a time interval, the implementation SHALL interpret it as a half-bounded or an unbounded interval (open range).
 ====
